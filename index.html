@@ -1,0 +1,14 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOURCE UTA · A+ · עיצוב A מול עיצוב B</title>
+<style>body{margin:0;background:#2a2d2c;color:#e7ecea;font-family:Segoe UI,Arial,sans-serif}
+header{position:sticky;top:0;background:#1D2321;padding:12px 24px;display:flex;gap:14px;align-items:center;border-bottom:3px solid #FF5400;z-index:2}
+h1{font-size:18px;margin:0;flex:1}button{background:#3a403e;color:#fff;border:0;padding:9px 18px;font-size:15px;cursor:pointer;border-radius:4px}button.on{background:#FF5400}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:22px;direction:rtl}.col h2{text-align:center;font-size:17px;margin:0 0 4px;color:#fff}.col p{text-align:center;margin:0 0 12px;font-size:13px;color:#b8c0bd}
+.col img{display:block;width:100%}.mods img{margin-bottom:12px}</style></head><body>
+<header><h1>SOURCE · UTA ‏(B0H2932QQ9) · A+ Premium · שני עיצובים שונים לגמרי</h1>
+<button class="on" onclick="v('d',this)">רצף מלא</button><button onclick="v('dm',this)">7 מודולים (כמו באמזון)</button></header>
+<div id="d" class="grid"><div class="col"><h2>עיצוב A · Field Manual</h2><p>נייר חול בהיר, דיו ותפוז, הדפסות תמונה מודבקות, שרטוט טכני</p><img src="A/full.jpg"></div>
+<div class="col"><h2>עיצוב B · Thermal / Night Ops</h2><p>שחור קולנועי, ראיית תרמית, ה-UTA בצבע אמיתי, HUD וסרט צילום</p><img src="B/full.jpg"></div></div>
+<div id="dm" class="grid mods" hidden><div class="col" id="a"><h2>עיצוב A</h2></div><div class="col" id="b"><h2>עיצוב B</h2></div></div>
+<script>for(let i=1;i<=7;i++){document.getElementById('a').insertAdjacentHTML('beforeend',`<img src="A/m${i}.jpg">`);
+document.getElementById('b').insertAdjacentHTML('beforeend',`<img src="B/m${i}.jpg">`)}
+function v(id,b){for(const x of ['d','dm'])document.getElementById(x).hidden=x!==id;document.querySelectorAll('button').forEach(e=>e.classList.toggle('on',e===b))}</script></body></html>
